@@ -45,14 +45,6 @@ Current Focus
 Strengthening my practical knowledge of cybersecurity, forensic investigation, Linux security, and networking.
 
 
-GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ashishkm5&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ashishkm5&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=ashishkm5&theme=tokyonight)
-
 
 Connect With Me
 
